@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07 08:36 CST",
+  "generated_at": "2026-12-08 08:39 CST",
   "report_date": "2026-12-04",
   "report_mode": "formal",
-  "watch_date": "2026-12-07",
+  "watch_date": "2026-12-08",
   "strategy_plan_date": "2026-12-04",
   "strategy_plan_status": "ok",
   "strategy_signal_date": "2026-12-04",
@@ -10,7 +10,7 @@
   "panel_date": "2026-12-04",
   "market_data_quality": {
     "status": "partial",
-    "finished_at": "2026-12-06T22:48:55.384093+00:00",
+    "finished_at": "2026-12-07T22:54:00.877950+00:00",
     "full_market_acceptance": false,
     "us_current_prices": {
       "target_session": "2026-12-04",
@@ -23,14 +23,14 @@
       "watched": [
         "MOG-B"
       ],
-      "independent_current_tail_count": 5,
+      "independent_current_tail_count": null,
       "independent_missing_volume_count": null,
       "yahoo_only_stale_count": 6,
       "full_ohlcv_acceptance": false,
       "extended_current": 42,
       "extended_total": 42,
       "cache_status": "rebuilt_verified",
-      "cache_date": "2026-12-04",
+      "cache_date": null,
       "cache_blocked_by_etfs": [],
       "source_day_note": null,
       "source_basis_review_required": [
@@ -107,7 +107,10 @@
   },
   "warnings": [
     "美国轮原始更新告警已完成定向修复及本地读回：本轮未解释行情缺口为0；MOG-B已核无新成交并继续跟踪。此结论不代表全部历史或全市场正式验收。",
-    "美股逐对象核验（2026-12-04）：1981/1982项有当日有效价格；无有效新K线继续跟踪：MOG-B。其中5项现价来自备用源，字段完整性以本地逐对象验收为准；Yahoo主源仍有6项旧行。",
+    "动量日报截至 2026-12-04，尚未更新到最近交易日。",
+    "最近一次动量更新失败（2026-12-07 18:03:53），页面保留已核验的旧版内容。",
+    "震荡突破监测截至 2026-12-04，未更新到最近交易日 2026-12-07。",
+    "美股逐对象核验（2026-12-04）：1981/1982项有当日有效价格；无有效新K线继续跟踪：MOG-B。其中未知项现价来自备用源，字段完整性以本地逐对象验收为准；Yahoo主源仍有6项旧行。",
     "外汇来源口径待核：JPY=X、EURUSD=X、KRW=X的同日双源收盘未确认相同日界线。扩展资产日期水位达到目标，不等于同口径收盘验收；保留独立来源，不混算。"
   ]
 }
