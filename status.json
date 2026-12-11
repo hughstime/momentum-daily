@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09 08:35 CST",
+  "generated_at": "2026-12-11 08:40 CST",
   "report_date": "2026-12-04",
   "report_mode": "formal",
-  "watch_date": "2026-12-09",
+  "watch_date": "2026-12-11",
   "strategy_plan_date": "2026-12-04",
   "strategy_plan_status": "ok",
   "strategy_signal_date": "2026-12-04",
@@ -10,7 +10,7 @@
   "panel_date": "2026-12-04",
   "market_data_quality": {
     "status": "partial",
-    "finished_at": "2026-12-08T22:52:35.774288+00:00",
+    "finished_at": "2026-12-10T22:52:19.161333+00:00",
     "full_market_acceptance": false,
     "us_current_prices": {
       "target_session": "2026-12-04",
@@ -56,23 +56,23 @@
       "industry_scope_cached": false
     },
     "latest_us_repair": {
-      "target_session": "2026-12-08",
+      "target_session": "2026-12-10",
       "counts": {
-        "objects": 1966,
-        "current": 1965,
+        "objects": 1951,
+        "current": 1950,
         "watched": 1,
         "unexplained_missing": 0
       },
-      "cache_status": "supplemented_verified",
+      "cache_status": "rebuilt_verified",
       "watched": [
-        "AKO-A"
+        "MOG-B"
       ],
       "full_market_acceptance": false
     },
     "latest_asia_unfinished": {
-      "target_session": "2026-12-08",
-      "unresolved_objects": 155,
-      "status": "unfinished_external_source_gaps",
+      "target_session": "2026-12-10",
+      "unresolved_objects": 3,
+      "status": "unfinished_source_conflicts_and_official_verification",
       "full_market_acceptance": false
     }
   },
@@ -125,13 +125,13 @@
     "美债10Y": "2026-12-04"
   },
   "warnings": [
-    "美国本地修复验收（2026-12-08）：1965/1966项达到目标日，缓存supplemented_verified；AKO-A本轮多源未报告新成交，继续跟踪。与下方旧日报日期分别标示，不代表全市场验收。",
+    "美国本地修复验收（2026-12-10）：1950/1951项达到目标日，缓存rebuilt_verified；MOG-B本轮多源未报告新成交，继续跟踪。与下方旧日报日期分别标示，不代表全市场验收。",
     "动量日报截至 2026-12-04，尚未更新到最近交易日。",
-    "最近一次动量更新失败（2026-12-08 18:05:00），页面保留已核验的旧版内容。",
-    "震荡突破监测截至 2026-12-04，未更新到最近交易日 2026-12-08。",
+    "最近一次动量更新失败（2026-12-10 18:00:36），页面保留已核验的旧版内容。",
+    "震荡突破监测截至 2026-12-04，未更新到最近交易日 2026-12-10。",
     "跨市场数据本轮未全部更新：部分行情失败、陈旧或被质量检查隔离；原日报正式验收不代表全市场验收。",
     "美股逐对象核验（2026-12-04）：1981/1982项有当日有效价格；无有效新K线继续跟踪：MOG-B。其中未知项现价来自备用源，字段完整性以本地逐对象验收为准；Yahoo主源仍有6项旧行。",
     "外汇来源口径待核：JPY=X、EURUSD=X、KRW=X的同日双源收盘未确认相同日界线。扩展资产日期水位达到目标，不等于同口径收盘验收；保留独立来源，不混算。",
-    "亚洲数据待补（2026-12-08）：155项必需日线仍未完成；港股官方核验状态以独立回执为准。保留原有效日期，不以美国轮更新覆盖亚洲缺口。"
+    "亚洲数据待补（2026-12-10）：3项必需日线仍未完成；港股官方核验状态以独立回执为准。保留原有效日期，不以美国轮更新覆盖亚洲缺口。"
   ]
 }
