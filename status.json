@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 08:40 CST",
+  "generated_at": "2026-12-11 08:47 CST",
   "report_date": "2026-12-04",
   "report_mode": "formal",
   "watch_date": "2026-12-11",
@@ -69,11 +69,10 @@
       ],
       "full_market_acceptance": false
     },
-    "latest_asia_unfinished": {
+    "latest_hk_repair": {
       "target_session": "2026-12-10",
-      "unresolved_objects": 3,
-      "status": "unfinished_source_conflicts_and_official_verification",
-      "full_market_acceptance": false
+      "queue_remaining": 0,
+      "scope": "HK completed daily bars; separate from report freshness"
     }
   },
   "formal_allowed": true,
@@ -132,6 +131,6 @@
     "跨市场数据本轮未全部更新：部分行情失败、陈旧或被质量检查隔离；原日报正式验收不代表全市场验收。",
     "美股逐对象核验（2026-12-04）：1981/1982项有当日有效价格；无有效新K线继续跟踪：MOG-B。其中未知项现价来自备用源，字段完整性以本地逐对象验收为准；Yahoo主源仍有6项旧行。",
     "外汇来源口径待核：JPY=X、EURUSD=X、KRW=X的同日双源收盘未确认相同日界线。扩展资产日期水位达到目标，不等于同口径收盘验收；保留独立来源，不混算。",
-    "亚洲数据待补（2026-12-10）：3项必需日线仍未完成；港股官方核验状态以独立回执为准。保留原有效日期，不以美国轮更新覆盖亚洲缺口。"
+    "港股遗留量额队列（2026-12-10）已完成港交所日报逐项核验及本地修复；无成交对象保留实际末日。日报生成故障仍单列，不能据此认定日报已更新。"
   ]
 }
